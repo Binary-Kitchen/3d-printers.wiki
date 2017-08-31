@@ -4,6 +4,8 @@ There are currently two 3D printers in the Binary Kitchen:
 * **Fabster** (status: defective heated bed)
 
 ## Mendel90
+<img src="https://github.com/Binary-Kitchen/3d-printers/blob/master/misc/mendel90-kitchen.jpg" width="300">
+
 The Mendel90 is a permanent loan from Timo and may only be used after instruction.
 
 * Nozzle diameter: **0.4 mm** (different nozzles are possible)
