@@ -11,3 +11,6 @@ The surface should look like this or like this:
 1. Press Connect
 1. The log on the right should show "Connect... start printer is now online".
 1. Press button for home position to test connection
+
+## Important commands for Pronterface
+* Getting to position quickly: **G1 X0 Y0 Z100 F30000**
