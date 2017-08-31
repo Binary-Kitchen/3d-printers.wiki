@@ -15,3 +15,9 @@ The Mendel90 is a permanent loan from Timo and may only be used after instructio
 To run the Mendel90 you need different software depending on what you want to do. Both are installed on the Kitchen computer (Slic3r via program menu and Pronterface is in ~/3D-Printing/Printrun).
 
 - **[Pronterface](Pronterface)**
+
+### Troubleshooting
+#### The filament is running out, what should I do?
+NEVER allow the printer to print blank. Before the filament becomes empty, do not print and rather throw away some filament!
+#### Change filament. How do I do that?
+To change the filament, the printer should be heated to the correct filament temperature via pronterface. Switch off the motors and manually remove the old filament from the extruder wheel (slowly and carefully, so that the filament does not tear off) and screw in the new filament and push it out of the extruder carefully and slowly.
