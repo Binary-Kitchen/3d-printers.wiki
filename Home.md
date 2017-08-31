@@ -12,4 +12,4 @@ The Mendel90 is a permanent loan from Timo and may only be used after instructio
 ### Software
 To run the Mendel90 you need different software depending on what you want to do. Both are installed on the Kitchen computer (Slic3r via program menu and Pronterface is in ~/3D-Printing/Printrun).
 
-#### [Pronterface](pronterface)
+- **[Pronterface](Pronterface)**
