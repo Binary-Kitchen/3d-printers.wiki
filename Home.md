@@ -6,8 +6,8 @@ There are currently two 3D printers in the Binary Kitchen:
 ## Mendel90
 The Mendel90 is a permanent loan from Timo and may only be used after instruction.
 
-* Nozzle diameter: 0.4 mm
-* Pressure range: 200x200x200x200 mm
+* Nozzle diameter: **0.4 mm** (different nozzles are possible)
+* Pressure range: **200x200x200x200 mm**
 
 ### Software
 To run the Mendel90 you need different software depending on what you want to do. Both are installed on the Kitchen computer (Slic3r via program menu and Pronterface is in ~/3D-Printing/Printrun).
@@ -15,7 +15,7 @@ To run the Mendel90 you need different software depending on what you want to do
 #### Pronterface
 [Pronterface](http://www.pronterface.com/) is a simple tool to send basic commands to the printer. With the program it is possible to send [G-code](https://de.wikipedia.org/wiki/Computerized_Numerical_Control#DIN.2FISO-Programmierung_bzw._G-Code) commands directly to the printer. For the Mendel90 we recommend the following config files:
 
-* Linux: pronsolerc. zip (lay in home directory)
+* Linux: [pronsolerc.zip](misc/pronsolerc.zip) (lay in home directory)
 * Windows: printrunconf. ini. zip (in the directory of. exe)
 
 The surface should look like this or like this:
