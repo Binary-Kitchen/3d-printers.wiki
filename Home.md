@@ -16,6 +16,7 @@ To run the Mendel90 you need different software depending on what you want to do
 
 - **[Pronterface](Pronterface)**
 - **[Slic3r](Slic3r)**
+- **Arduino IDE v1.0.1**
 
 ## Calibration
 In order to obtain exact print-outs it is necessary to calibrate the 3D printer accurately. For the mendel90 there are different possibilities. For details see [Calibration](Calibration).
