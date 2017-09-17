@@ -25,13 +25,4 @@ To run the Mendel90 you need different software depending on what you want to do
 In order to obtain exact print-outs it is necessary to calibrate the 3D printer accurately. For the mendel90 there are different possibilities. For details see [Calibration](Calibration).
 
 ## Troubleshooting
-### The filament is running out, what should I do?
-NEVER allow the printer to print blank. Before the filament becomes empty, do not print and rather throw away some filament!
-### Change filament. How do I do that?
-To change the filament, the printer should be heated to the correct filament temperature via OctoPi control. Switch off the motors and manually remove the old filament from the extruder wheel (slowly and carefully, so that the filament does not tear off) and screw in the new filament and push it out of the extruder carefully and slowly.
-### Which filament can be printed?
-Everything what you can print with a 3D-Printer and 1,75mm diameter. No own material is allowed to print in the Mendel90. Use the Kitchen spools.
-### Which temperature should I use?
-This is depending on the filament. We mostly use [Colorfabb nGen](https://colorfabb.com/materials/co-polyesters/ngen) but also have different materials. Pleas ALWAYS check the label on the filament spool and also consider this guide for nGen: [How to print with nGen](http://learn.colorfabb.com/how-to-print-with-ngen/)
-### No filament comes out of the nozzle but gets still pulled from the spool. Whats wrong?
-Stop the extrusion process! This mostly means the nozzle is blocked. 
+For Troubleshooting see [FAQ](faq)
