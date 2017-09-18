@@ -5,7 +5,7 @@ This troubleshooting and FAQ is only for the Mendel90 but can be used in parts f
 ## Things to Consider
 * ALWAYS make sure that the filament roll can roll cleanly. If the filament becomes knotted, this can destroy the 3D printer.
 * Keep the printing bed clean of dust and fat.
-
+* Settings on the 3d-printer computer in the kitchen will be reset after restart.
 ## FAQ
 
 ### The filament is running out, what should I do?
