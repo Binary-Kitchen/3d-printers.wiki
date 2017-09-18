@@ -1,6 +1,12 @@
 # Troubleshooting and FAQ
 
-## Mendel 90
+This troubleshooting and FAQ is only for the Mendel90 but can be used in parts for other 3D-printers.
+
+## Things to Consider
+* ALWAYS make sure that the filament roll can roll cleanly. If the filament becomes knotted, this can destroy the 3D printer.
+* Keep the printing bed clean of dust and fat.
+
+## FAQ
 
 ### The filament is running out, what should I do?
 NEVER allow the printer to print blank. Before the filament becomes empty, do not print and rather throw away some filament!
@@ -25,3 +31,12 @@ Stop the extrusion process! This mostly means the nozzle is blocked. Try followi
 
 ### How do I clean the printing bed?
 The printing bed must always be free from fat and dust. Clean it with alcohol or if you use the glue stick: Soap water. Be careful so that no liquid goes to the electronic parts.
+
+### My print does not look nice. What can I do?
+During the slice process, there are many parameters that influence the 3D printing process. Different error patterns indicate different parameters. The following instructions provide a good overview of the common mistakes: https://all3dp.com/1/common-3d-printing-problems-troubleshooting-3d-printer-issues/
+
+### I have an Idea. How can I create a model?
+First of all, have a look at all these thing-databases out there. A good source for stuff is https://www.thingiverse.com/.
+If you want to create models by your own you need CAD-Tools:
+* https://www.tinkercad.com/ (Easy to use, basic but good)
+* https://www.freecadweb.org/ (Very complex but you can do everything with it)
