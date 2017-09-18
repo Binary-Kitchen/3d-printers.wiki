@@ -6,8 +6,10 @@ We are using [Triffid Hunter's Calibration Guide](http://reprap.org/wiki/Triffid
 - Full steps per revolution: **200 Steps** (1,8° per step)
 - Stepper driver: **16 Microsteps** (A4988 Driver)
 - Pulleys: **16 Teeth**
-- Belt Pitch: **T2,5** (2,5 mm)
-- Teeth on the extruder gear: TBC
+- Belt pitch: **T2,5** (2,5 mm)
+- thread pitch **1** (1 mm/step)
+- Teeth on the extruder gear: small wheel **11 teeth**, big wheel **39 teeth**
+- effective diameter **7 mm**
 
 ## Bed Leveling
 To level the height, we are using a smoothed metal rod with exact 12mm (the size does not matter, only an exact value). Drive the Extruder to 12 mm and see if the rod gently fits below the extruder's tip. Test this for every corner of the bed.
